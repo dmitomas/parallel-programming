@@ -1,0 +1,8 @@
+Package: getopt
+Version: 0
+Port-Version: 3
+Depends: getopt-win32
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 8f6817002f0309a2a19a5fdb67fc6d02c3e859caa691c36c55b3ead0c08614f6
+Description: The getopt and getopt_long functions automate some of the chore involved in parsing typical unix command line options.

@@ -1,0 +1,33 @@
+Package: vcpkg-cmake-config
+Version: 2026-07-21
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 41485abe339954d0035e2817749e2c78e5c010a76b8ef38bf0c6c7f00d3c4bb2
+Status: install ok installed
+
+Package: vcpkg-cmake
+Version: 2025-08-07
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 5404df7b87278f7bc75eed94fdfcae6f5dc8d3f0af97b9614cae4a56fee50929
+Status: install ok installed
+
+Package: getopt-win32
+Version: 2.42.0
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 4a73cd7bf7e1a0538fea7f218db78a64f4d49b6a8d480a0ef889b533962807c6
+Description: Full getopt port for unicode and multibyte windows applications
+Status: install ok installed
+
+Package: getopt
+Version: 0
+Port-Version: 3
+Depends: getopt-win32
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 8f6817002f0309a2a19a5fdb67fc6d02c3e859caa691c36c55b3ead0c08614f6
+Description: The getopt and getopt_long functions automate some of the chore involved in parsing typical unix command line options.
+Status: install ok installed
+
